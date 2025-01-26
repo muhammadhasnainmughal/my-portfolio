@@ -5,7 +5,7 @@ export const personalData = {
   description: `
 3+ Years as Computer Teacher at Saki Institute Science & Technology, Sukkur.
 1+ Year as Digital Marketing Trainer at Saki Institute.
-2+ Years as Web Developer at HM Developers.
+2+ Years as Web & Software Developer at HM Developers.
 
 Passionate programmer and problem solver with a self-learning attitude.
 I love exploring new technologies and creating impactful software solutions.
