@@ -10,7 +10,7 @@ function Navbar() {
           <Link
             href="/"
             className=" text-[#16f2b3] text-3xl font-bold">
-            MUHAMMAD HASNAIN MUGHAL
+            M HASNAIN MUGHAL
           </Link>
         </div>
 
