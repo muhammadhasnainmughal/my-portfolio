@@ -1,6 +1,6 @@
 export const personalData = {
   name: "Muhammad Hasnain Mughal",
-  profile: '/myprofile.png',
+  profile: '/myprofile.jpg',
   designation: "Software Developer",
   description: `
 3+ Years as Computer Teacher at Saki Institute Science & Technology, Sukkur.
